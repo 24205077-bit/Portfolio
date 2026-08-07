@@ -19,11 +19,5 @@ pipeline {
                 echo 'Testing Portfolio'
             }
         }
-
-        stage('Package') {
-            steps {
-                bat 'docker build -t portfolio:%BUILD_NUMBER% .'
-            }
-        }
     }
 }
